@@ -1,0 +1,15 @@
+{
+  "vhosts": [
+    {
+      "name": "my_vhost"
+    }
+  ],
+  "queues": [
+    {
+      "name": "queue",
+      "vhost": "my_vhost",
+      "durable": true,
+      "auto_delete": false
+    }
+  ]
+}
